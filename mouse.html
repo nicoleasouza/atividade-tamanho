@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div id="caixa" 
+ style= "width:200px; height:200px ; background-color:rgb(90, 140, 216);"> 
+ passe o mouse 
+</div>
+
+<script>
+let caixa = document.getElementById("caixa");
+
+caixa.addEventListener("mouseover", function(){ 
+caixa.style.backgroundColor = "green";
+});
+caixa.addEventListener("mouseout" , function(){
+caixa.style.backgroundColor = "purple";
+
+})
+
+
+
+
+</script>
+</body>
+</html>
